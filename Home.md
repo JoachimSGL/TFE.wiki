@@ -21,6 +21,7 @@ Mon projet de TFE se portera sur le monde de la musique et aura pour but de rend
 ## N°4 : En tant qu'utilisateur, je souhaite pouvoir créer mes propres morceaux via ce système de piano virtuel.
 -L'interface sera similaire à la user story n°2 mais plusieurs fonction d'édition seront disponibles.<br>
 
-## N°5 : En tant qu'utilisateur, je souhaite pouvoir sauvegarder mes morceaux créé ainsi que de pouvoir les rééditer quand je le souhaiterai.
+## N°5 : En tant qu'utilisateur, je souhaite pouvoir sauvegarder mes morceaux créés ainsi que de pouvoir les rééditer quand je le souhaiterai.
 -L'interface sera similaire à la user story n°3 mais les morceaux seront redirigé vers la user story n°4. <br>
 
+## N°6 : En tant qu'utilisateur, je souhaite pouvoir transformer mes morceaux créés en partitions ainsi que de les exporter en pdf.
