@@ -18,4 +18,9 @@ Mon projet de TFE se portera sur le monde de la musique et aura pour but de rend
 -Toutes les partitions pourront être sauvegardée afin de les récupérer par la suite.<br>
 -Les partitions seront disponible via une interface accessible via l'écran d'accueil<br>
 
-## N°4 :  
+## N°4 : En tant qu'utilisateur, je souhaite pouvoir créer mes propres morceaux via ce système de piano virtuel.
+-L'interface sera similaire à la user story n°2 mais plusieurs fonction d'édition seront disponibles.<br>
+
+## N°5 : En tant qu'utilisateur, je souhaite pouvoir sauvegarder mes morceaux créé ainsi que de pouvoir les rééditer quand je le souhaiterai.
+-L'interface sera similaire à la user story n°3 mais les morceaux seront redirigé vers la user story n°4. <br>
+
