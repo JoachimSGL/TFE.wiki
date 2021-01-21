@@ -1,0 +1,1 @@
+# Aspects techniques/difficiles du projet
